@@ -41,21 +41,15 @@ git clone https://github.com/jinxituly/polymarket-trading-bot-BTC-15min
 cd polymarket-trading-bot-BTC-15min
 ```
 
-### Step 2 — Get Your Private Key from Polymarket
+### Step 2 — Get Your Private Key (Magic Reveal)
 
-1. Go to [polymarket.com](https://polymarket.com) and log in
-2. Open your browser **DevTools** → `F12` or `Ctrl+Shift+I`
-3. Go to the **Console** tab
-4. Type the following command and press Enter:
+1. Go to **[https://reveal.magic.link/polymarket](https://reveal.magic.link/polymarket)**
+2. Log in with the **same email** you used to create your Polymarket account
+3. Once authenticated, your **private key** will be displayed on screen
+4. Click **Copy** to copy it to your clipboard ✅
+   - It looks like: `0xab12cd34...ef567890`
 
-```js
-copy(JSON.parse(localStorage.getItem("polymarket-auth"))?.signer)
-```
-
-5. Your **private key** is now copied to your clipboard ✅
-   - It looks like: `0x04431770e1c3...7714a61a7`
-
-> 💡 This is the **Magic Reveal** method — it extracts the signer key that Polymarket generated for your account.
+> ⚠️ **Never share your private key with anyone.** This key controls your Polymarket wallet.
 
 ### Step 3 — Add Your Private Key to `.env`
 
