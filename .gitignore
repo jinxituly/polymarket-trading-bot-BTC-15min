@@ -1,0 +1,21 @@
+# Environment / secrets
+
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Logs & trade data (optional — uncomment to exclude)
+# logs/
+# trades/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

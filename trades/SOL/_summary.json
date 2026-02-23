@@ -1,0 +1,35 @@
+{
+  "label": "SOL",
+  "last_updated": "2026-02-23T18:27:34.565980+00:00",
+  "total_trades": 2,
+  "open_trades": 0,
+  "closed_trades": 2,
+  "wins": 1,
+  "losses": 1,
+  "win_rate_pct": 50.0,
+  "total_pnl": 0.2,
+  "avg_pnl_per_trade": 0.1,
+  "avg_win": 2.3,
+  "avg_loss": -2.1,
+  "profit_factor": 1.0952,
+  "max_win_streak": 1,
+  "max_lose_streak": 1,
+  "avg_entry_time_remaining_sec": 377.1,
+  "exit_type_breakdown": {
+    "market_expired": 2
+  },
+  "by_side": {
+    "yes": {
+      "trades": 1,
+      "wins": 0,
+      "win_rate_pct": 0.0,
+      "pnl": -2.1
+    },
+    "no": {
+      "trades": 1,
+      "wins": 1,
+      "win_rate_pct": 100.0,
+      "pnl": 2.3
+    }
+  }
+}

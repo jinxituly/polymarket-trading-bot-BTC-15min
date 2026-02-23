@@ -1,0 +1,83 @@
+{
+  "trade_id": "20260223_182516_f97373d8",
+  "asset": "XRP",
+  "side": "no",
+  "token_id": "45235107129328572416408958185475591635920343855289262678312395911313890865456",
+  "condition_id": "0x7dbbe4e6ed226ee597fecb60b4e339a3280fad8678fad4fae72f7be5cbdf1cf7",
+  "market_question": "XRP Up or Down - February 23, 1:15PM-1:30PM ET",
+  "market_end_time": "2026-02-23T18:30:00+00:00",
+  "dry_run": true,
+  "bankroll_at_entry": 1000.2,
+  "entry_price": 0.49,
+  "size": 12.0,
+  "entry_cost": 5.88,
+  "order_id": "DRY_44cbeb3c7199",
+  "entry_timestamp": "2026-02-23T18:25:16.879557+00:00",
+  "time_remaining_at_entry_sec": 283.2,
+  "strategy": {
+    "composite_score": -0.413869,
+    "confidence": 0.341442,
+    "recommended_side": "no",
+    "signals": {
+      "rsi": 0.0,
+      "imbalance": -0.048651,
+      "velocity_decel": -1.0,
+      "mean_reversion": -0.517387,
+      "support_resist": 0.476,
+      "price_direction": -1.0
+    },
+    "reason": "Bearish=-0.414 conf=0.34 [rsi=+0.00 imb=-0.05 vel=-1.00 mr=-0.52 sr=+0.48 dir=-1.00] active=5/6 agree=80%"
+  },
+  "orderbook_entry": {
+    "yes": {
+      "best_bid": 0.51,
+      "best_ask": 0.53,
+      "mid": 0.52,
+      "spread_pct": 3.8462,
+      "bid_depth": 6279.77,
+      "ask_depth": 6464.36
+    },
+    "no": {
+      "best_bid": 0.47,
+      "best_ask": 0.49,
+      "mid": 0.48,
+      "spread_pct": 4.1667,
+      "bid_depth": 6464.36,
+      "ask_depth": 6336.77
+    }
+  },
+  "parameters": {
+    "target_entry_price": 0.49,
+    "stop_loss_price": 0.22,
+    "trailing_stop_distance": 0.15,
+    "emergency_exit_price": 0.2,
+    "strategy_confidence_threshold": 0.3,
+    "rsi_period": 8,
+    "rsi_oversold": 35.0,
+    "rsi_overbought": 65.0,
+    "imbalance_threshold": 1.0,
+    "mean_reversion_std": 1.5,
+    "price_decel_window": 4
+  },
+  "exit_price": 0.93,
+  "exit_timestamp": "2026-02-23T18:27:34.552659+00:00",
+  "exit_reason": "PAIR WIN: NO hit $0.93",
+  "exit_order_id": "DRY_EXIT_3fef69605ab9",
+  "exit_type": "pair_win",
+  "high_water_mark": 0.49,
+  "trailing_stop_level_at_exit": 0.33999999999999997,
+  "time_remaining_at_exit_sec": 145.4,
+  "pnl": 5.28,
+  "pnl_pct": 89.7959,
+  "won": true,
+  "duration_sec": 137.7,
+  "orderbook_exit": {
+    "best_bid": 0.93,
+    "best_ask": 0.94,
+    "mid": 0.935,
+    "spread_pct": 1.0695,
+    "bid_depth": 9370.63,
+    "ask_depth": 5823.68
+  },
+  "status": "closed"
+}

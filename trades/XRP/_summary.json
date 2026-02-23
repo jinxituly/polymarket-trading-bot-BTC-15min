@@ -1,0 +1,36 @@
+{
+  "label": "XRP",
+  "last_updated": "2026-02-23T18:27:34.567619+00:00",
+  "total_trades": 2,
+  "open_trades": 0,
+  "closed_trades": 2,
+  "wins": 1,
+  "losses": 1,
+  "win_rate_pct": 50.0,
+  "total_pnl": 0.24,
+  "avg_pnl_per_trade": 0.12,
+  "avg_win": 5.28,
+  "avg_loss": -5.04,
+  "profit_factor": 1.0476,
+  "max_win_streak": 1,
+  "max_lose_streak": 1,
+  "avg_entry_time_remaining_sec": 282.0,
+  "exit_type_breakdown": {
+    "pair_win": 1,
+    "pair_close": 1
+  },
+  "by_side": {
+    "yes": {
+      "trades": 1,
+      "wins": 0,
+      "win_rate_pct": 0.0,
+      "pnl": -5.04
+    },
+    "no": {
+      "trades": 1,
+      "wins": 1,
+      "win_rate_pct": 100.0,
+      "pnl": 5.28
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "label": "ALL",
+  "last_updated": "2026-02-23T18:27:34.568895+00:00",
+  "total_trades": 4,
+  "open_trades": 0,
+  "closed_trades": 4,
+  "wins": 2,
+  "losses": 2,
+  "win_rate_pct": 50.0,
+  "total_pnl": 0.44,
+  "avg_pnl_per_trade": 0.11,
+  "avg_win": 3.79,
+  "avg_loss": -3.57,
+  "profit_factor": 1.0616,
+  "max_win_streak": 1,
+  "max_lose_streak": 1,
+  "avg_entry_time_remaining_sec": 329.5,
+  "exit_type_breakdown": {
+    "market_expired": 2,
+    "pair_win": 1,
+    "pair_close": 1
+  },
+  "by_side": {
+    "yes": {
+      "trades": 2,
+      "wins": 0,
+      "win_rate_pct": 0.0,
+      "pnl": -7.14
+    },
+    "no": {
+      "trades": 2,
+      "wins": 2,
+      "win_rate_pct": 100.0,
+      "pnl": 7.58
+    }
+  },
+  "per_asset": {
+    "SOL": {
+      "trades": 2,
+      "wins": 1,
+      "pnl": 0.2
+    },
+    "XRP": {
+      "trades": 2,
+      "wins": 1,
+      "pnl": 0.24
+    }
+  }
+}

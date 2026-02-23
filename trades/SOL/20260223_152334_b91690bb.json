@@ -1,0 +1,83 @@
+{
+  "trade_id": "20260223_152334_b91690bb",
+  "asset": "SOL",
+  "side": "no",
+  "token_id": "65630917083755670178125944739024316237925833624380029307040797041824450733692",
+  "condition_id": "0x1f34229811f38f51be028654baeb308fa1ba2e3cf0f99c40ad7af6f55c36c715",
+  "market_question": "Solana Up or Down - February 23, 10:15AM-10:30AM ET",
+  "market_end_time": "2026-02-23T15:30:00+00:00",
+  "dry_run": true,
+  "bankroll_at_entry": 1000.0,
+  "entry_price": 0.48,
+  "size": 10.0,
+  "entry_cost": 4.8,
+  "order_id": "DRY_859c00feb5ea",
+  "entry_timestamp": "2026-02-23T15:23:34.029217+00:00",
+  "time_remaining_at_entry_sec": 386.1,
+  "strategy": {
+    "composite_score": -0.377212,
+    "confidence": 0.3112,
+    "recommended_side": "no",
+    "signals": {
+      "rsi": -0.047619,
+      "imbalance": 0.181564,
+      "velocity_decel": -1.0,
+      "mean_reversion": 0.0,
+      "support_resist": -0.26728,
+      "price_direction": -0.909091
+    },
+    "reason": "Bearish=-0.377 conf=0.31 [rsi=-0.05 imb=+0.18 vel=-1.00 mr=+0.00 sr=-0.27 dir=-0.91] active=5/6 agree=80%"
+  },
+  "orderbook_entry": {
+    "yes": {
+      "best_bid": 0.52,
+      "best_ask": 0.53,
+      "mid": 0.525,
+      "spread_pct": 1.9048,
+      "bid_depth": 10654.46,
+      "ask_depth": 9721.18
+    },
+    "no": {
+      "best_bid": 0.47,
+      "best_ask": 0.48,
+      "mid": 0.475,
+      "spread_pct": 2.1053,
+      "bid_depth": 9721.18,
+      "ask_depth": 10654.46
+    }
+  },
+  "parameters": {
+    "target_entry_price": 0.49,
+    "stop_loss_price": 0.22,
+    "trailing_stop_distance": 0.15,
+    "emergency_exit_price": 0.2,
+    "strategy_confidence_threshold": 0.3,
+    "rsi_period": 8,
+    "rsi_oversold": 35.0,
+    "rsi_overbought": 65.0,
+    "imbalance_threshold": 1.0,
+    "mean_reversion_std": 1.5,
+    "price_decel_window": 4
+  },
+  "exit_price": 0.71,
+  "exit_timestamp": "2026-02-23T15:30:00.805200+00:00",
+  "exit_reason": "MARKET EXPIRED: sol-updown-15m-1771859700 ended (direction=favorable, bid=0.7100 vs entry=0.4800)",
+  "exit_order_id": "DRY_EXIT_f4939ba780a7",
+  "exit_type": "market_expired",
+  "high_water_mark": 0.48,
+  "trailing_stop_level_at_exit": 0.32999999999999996,
+  "time_remaining_at_exit_sec": 0.0,
+  "pnl": 2.3,
+  "pnl_pct": 47.9167,
+  "won": true,
+  "duration_sec": 386.8,
+  "orderbook_exit": {
+    "best_bid": 0.71,
+    "best_ask": 0.73,
+    "mid": 0.72,
+    "spread_pct": 2.7778,
+    "bid_depth": 8246.89,
+    "ask_depth": 6376.13
+  },
+  "status": "closed"
+}
